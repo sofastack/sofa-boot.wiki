@@ -254,4 +254,4 @@ public class UnitTestCaseWithoutArk {
 
 ## 目前 SOFABoot 中内置支持类隔离的插件
 
-* [SOFARPC]()
+* [SOFARPC](https://github.com/alipay/sofa-rpc)
