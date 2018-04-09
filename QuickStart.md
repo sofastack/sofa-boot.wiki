@@ -127,4 +127,4 @@ logging.path=./logs
 </dependency>
 ```
 
-使用 `SofaBootRunner` 和 `SofaJUnit4Runner` 的好处是方便和 SOFAArk 类隔离框架的集成和剥离，详细请参考[类隔离](./classloader)
+需要注意的是，如果需要使用 SOFABoot 的[类隔离](./classloader)的能力，则必须需要引入上述的依赖，并且使用 `SofaBootRunner` 和 `SofaJUnit4Runner`  来测试。
