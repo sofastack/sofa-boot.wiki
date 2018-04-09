@@ -1,0 +1,45 @@
+SOFABoot 是在 Spring Boot 的基础上提供的功能扩展。基于 Spring Boot 的机制，SOFABoot 管理了 SOFAStack 中各个中间件的依赖，并且提供了 Spring Boot 的 Starter，方便用户在 Spring Boot 中使用 SOFAStack 中间件。
+
+## SOFABoot 依赖管理
+
+在使用 SOFAStack 中间件之前，首先需要在一个现有的 Spring Boot 的工程中添加对应的依赖，有两种方式可以引入 SOFABoot 的依赖管理，一种是通过修改 `<parent>` 的方式，一种是在 `dependencyManagement` 下增加依赖的方式。
+
+修改 `<parent>` 的方式，只需要将原来的 Spring Boot 工程中的 `<parent>` 改成如下的配置即可：
+
+```xml
+<parent>
+    <groupId>com.alipay.sofa</groupId>
+    <artifactId>sofaboot-dependencies</artifactId>
+    <version>${sofaboot.version}</version>
+</parent>
+```
+
+在 `dependencyManagement` 下增加依赖的方式，只需要将下面的依赖加入到 `dependencyManagement` 下即可：
+
+```xml
+<dependency>
+    <groupId>com.alipay.sofa</groupId>
+    <artifactId>sofaboot-dependencies</artifactId>
+    <version>${sofaboot.version}</version>
+    <type>pom</type>
+    <scope>import</scope>
+</dependency>
+```
+
+*说明: `${sofaboot.version}` 为具体的 SOFABoot 版本，如：`2.3.0`。*
+
+*请注意，当前的 SOFABoot 的 2.3.0 的版本是基于 Spring Boot 1.4.2.RELEASE 来构建的*
+
+
+## 引入 SOFAStack 中间件
+
+SOFABoot 使用一系列后缀为 `-sofa-boot-starter` 来标示一个中间件服务，如果想要使用某个中间件，直接添加对应的依赖即可。例如，如果期望使用 SOFARPC，只需增加下面的 Maven 依赖即可：
+
+```xml
+<dependency>
+    <groupId>com.alipay.sofa</groupId>
+    <artifactId>rpc-sofa-boot-starter</artifactId>
+</dependency>
+```
+
+注意上面的 Maven 依赖中并没有声明版本，这个是因为版本已经在 `sofaboot-dependencies` 里面声明好。这样做的好处是对于 SOFAStack 下的中间件，用户统一进行升级即可，不需要单独升级一个中间件的版本，防止出现依赖冲突以及兼容性的问题。
