@@ -78,8 +78,8 @@ SOFABoot 提供了类隔离框架 SOFAArk, 弥补了 Spring Boot 在类隔离能
 
 ```xml
 <dependency>
-	<groupId>com.alipay.sofa</groupId>
-	<artifactId>sofa-ark-springboot-starter</artifactId>
+    <groupId>com.alipay.sofa</groupId>
+    <artifactId>sofa-ark-springboot-starter</artifactId>
 </dependency>
 ```
 
@@ -89,9 +89,9 @@ SOFABoot 的类隔离框架会自动检测应用中是否有引入 Ark Plugin（
 
 ```xml
 <dependency>
-	<groupId>com.alipay.sofa</groupId>
-	<artifactId>rpc-sofa-boot-starter</artifactId>
-	<classifier>ark-plugin</classifier>
+    <groupId>com.alipay.sofa</groupId>
+    <artifactId>rpc-sofa-boot-starter</artifactId>
+    <classifier>ark-plugin</classifier>
 </dependency>
 ```
 
