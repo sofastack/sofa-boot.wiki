@@ -16,7 +16,7 @@ SOFABoot 提供了类隔离框架 SOFAArk, 弥补了 Spring Boot 在类隔离能
 配置模板如下：
 
 ```xml
-build>
+<build>
     <plugins>
         <plugin>
             <groupId>com.alipay.sofa</groupId>
