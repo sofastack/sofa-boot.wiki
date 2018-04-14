@@ -2,7 +2,9 @@
 
 ## 环境准备
 
-要使用 SOFABoot，需要先准备好一个基础的环境，SOFABoot 需要 JDK7 或者 JDK8 ，需要采用 Apache Maven 2.2.5 或者以上的版本来编译。
+要使用 SOFABoot，需要先准备好基础环境，SOFABoot 依赖以下环境：
+- JDK7 或 JDK8 
+- 需要采用 Apache Maven 2.2.5 或者以上的版本来编译
 
 ## 创建工程
 
@@ -10,7 +12,7 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
 
 ## 引入 SOFABoot 
 
-在创建好一个 Spring Boot 的工程之后，接下来就需要引入 SOFABoot 的依赖，首先，需要将
+在创建好一个 Spring Boot 的工程之后，接下来就需要引入 SOFABoot 的依赖，首先，需要将上文中生成的 Spring Boot 工程的 `zip` 包解压后，修改 maven 项目的配置文件 `pom.xml`：
 
 ```xml
 <parent>
