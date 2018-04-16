@@ -16,8 +16,8 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
 
 ```xml
 <parent>
-	<groupId>org.springframework.boot</groupId>
-	<artifactId>spring-boot-starter-parent</artifactId>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
 	<version>${spring.boot.version}</version>
 	<relativePath/> 
 </parent>
@@ -37,8 +37,8 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
 
 ```xml
 <dependency>
-   <groupId>com.alipay.sofa</groupId>
-   <artifactId>healthcheck-sofa-boot-starter</artifactId>
+    <groupId>com.alipay.sofa</groupId>
+    <artifactId>healthcheck-sofa-boot-starter</artifactId>
 </dependency>
 ```
 
