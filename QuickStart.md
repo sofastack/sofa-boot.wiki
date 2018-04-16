@@ -18,8 +18,8 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
 <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-	<version>${spring.boot.version}</version>
-	<relativePath/> 
+    <version>${spring.boot.version}</version>
+    <relativePath/> 
 </parent>
 ```
 
