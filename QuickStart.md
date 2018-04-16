@@ -12,7 +12,7 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
 
 ## 引入 SOFABoot 
 
-在创建好一个 Spring Boot 的工程之后，接下来就需要引入 SOFABoot 的依赖，首先，需要将上文中生成的 Spring Boot 工程的 `zip` 包解压后，修改 maven 项目的配置文件 `pom.xml`：
+在创建好一个 Spring Boot 的工程之后，接下来就需要引入 SOFABoot 的依赖，首先，需要将上文中生成的 Spring Boot 工程的 `zip` 包解压后，修改 maven 项目的配置文件 `pom.xml`，将
 
 ```xml
 <parent>
@@ -62,7 +62,7 @@ logging.path=./logs
 2018-04-05 21:36:26.659  INFO ---- Tomcat started on port(s): 8080 (http)
 ```
 
-可以通过在浏览器中输入 `http://localhost:8080/sofaboot/versions` 来查看当前 SOFABoot 中使用 Maven 插件生成的版本信息汇总，结果类似如下：
+可以通过在浏览器中输入 [http://localhost:8080/sofaboot/versions](http://localhost:8080/sofaboot/versions) 来查看当前 SOFABoot 中使用 Maven 插件生成的版本信息汇总，结果类似如下：
 
 ```json
 [
@@ -78,7 +78,7 @@ logging.path=./logs
 ]
 ```
 
-可以通过在浏览器中输入 `http://localhost:8080/health/readiness` 查看应用 Readiness Check 的状况，类似如下：
+可以通过在浏览器中输入 [http://localhost:8080/health/readiness](http://localhost:8080/health/readiness) 查看应用 Readiness Check 的状况，类似如下：
 
 ```json
 {
