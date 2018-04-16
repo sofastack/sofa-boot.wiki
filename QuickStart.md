@@ -122,11 +122,11 @@ logging.path=./logs
 ## 测试
 我们知道，SpringBoot 官方提供了和 JUnit4 集成的 `SpringRunner`, 用于集成测试用例的编写； 在 SOFABoot 中，依然可以使用原生的 `SpringRunner`， 但是推荐使用 SOFABoot 自带的 `SofaBootRunner` 以及 `SofaJUnit4Runner` 编写集成测试和单元测试；应用需要额外引入如下 Starter:
 
-```java
+```xml
 <dependency>
     <groupId>com.alipay.sofa</groupId>
     <artifactId>test-sofa-boot-starter</artifactId>
 </dependency>
 ```
 
-需要注意的是，如果需要使用 SOFABoot 的[类隔离](./classloader)的能力，则必须需要引入上述的依赖，并且使用 `SofaBootRunner` 和 `SofaJUnit4Runner`  来测试。
+需要注意的是，如果需要使用 SOFABoot 的[类隔离](./Classloader-Isolation)的能力，则必须需要引入上述的依赖，并且使用 `SofaBootRunner` 和 `SofaJUnit4Runner`  来测试。
