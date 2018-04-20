@@ -1,4 +1,4 @@
-SOFABoot 为 Spring Boot 的健康检查能力增加了 Readiness Check 的能力。如果你需要使用 SOFAStack 中间件，那么建议使用 SOFABoot 的健康检查能力的扩展，来更优雅的上线应用实例
+SOFABoot 为 Spring Boot 的健康检查能力增加了 Readiness Check 的能力。如果你需要使用 SOFA 中间件，那么建议使用 SOFABoot 的健康检查能力的扩展，来更优雅的上线应用实例
 
 ## 引入健康检查扩展
 
@@ -23,7 +23,7 @@ SOFABoot 为 Spring Boot 的健康检查能力增加了 Readiness Check 的能�
 2018-04-06 23:29:50,240 INFO  main                             - Readiness check result: success
 ```
 
-目前 SOFAStack 下的中间件已经通过 SOFABoot 的 Readiness Check 的能力来控制了上游流量的进入，但是一个应用的流量可能并不是全部都是从中间件进入的，比较常见的还有从负载均衡器进入的，为了控制从负载均衡器进入的流量，建议使用者通过 PAAS 来访问 Readiness Check 的结果，根据结果来控制是否要在负载均衡器中上线对应的节点。
+目前 SOFA 中间件已经通过 SOFABoot 的 Readiness Check 的能力来控制了上游流量的进入，但是一个应用的流量可能并不是全部都是从中间件进入的，比较常见的还有从负载均衡器进入的，为了控制从负载均衡器进入的流量，建议使用者通过 PAAS 来访问 Readiness Check 的结果，根据结果来控制是否要在负载均衡器中上线对应的节点。
 
 ## 扩展 Readiness Check 能力
 
@@ -43,5 +43,5 @@ com.alipay.sofa.healthcheck.startup.SofaBootAfterReadinessCheckCallback | 如果
 Readiness Check 配置项 | 说明 | 默认值
 ----|------|----
 com.alipay.sofa.healthcheck.skip.all | 是否跳过整个 Readiness Check 阶段  | false
-com.alipay.sofa.healthcheck.skip.component | 是否跳过 SOFAStack 中间件的 Readiness Check  | false
+com.alipay.sofa.healthcheck.skip.component | 是否跳过 SOFA 中间件的 Readiness Check  | false
 com.alipay.sofa.healthcheck.skip.indicator | 是否跳过 HealthIndicator 的 Readiness Check  | false
