@@ -18,4 +18,4 @@ SOFABoot 在 Spring Boot 的基础上，提供了以下能力：
 
 SOFABoot 本身就脱胎于蚂蚁金服内部对于 Spring Boot 的实践，补充了 Spring Boot 在大规模金融级的生产场景下的一些不足的地方，所以 SOFABoot 也特别适合于这样的场景。
 
-当然，SOFABoot 的每个组件都是可选的，用户可以灵活选择其中的功能来使用，比如如果仅仅想在 Spring Boot 下面引入 SOFA 中间件，就可以不用引入 SOFABoot 中的类隔离的能力。
+当然，SOFABoot 的每个组件都是可选的，用户可以灵活选择其中的功能来使用，比如如果仅仅想在 Spring Boot 下面引入 SOFA 中间件，就不需要引入 SOFABoot 中的类隔离的能力。
