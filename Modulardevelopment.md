@@ -19,13 +19,13 @@ SOFABoot 框架定义了 SOFABoot 模块的概念，一个 SOFABoot 模块是一
 - 运行时，每个 SOFABoot 模块的 Spring 上下文是隔离的，模块间定义的 Bean 不会相互影响；
 - 每个 SOFABoot 模块是功能完备且自包含的，可以很容易在不同的 SOFABoot 应用中进行模块迁移和复用，只需将 SOFABoot 模块整个拷贝过去，调整 Maven 依赖，即可运行。
 
-SOFABoot 模块的格式定义见: [SOFABoot 模块](./SOFABoot-Module.md)。
+SOFABoot 模块的格式定义见: [SOFABoot 模块](./SOFABoot-Module)。
 
 ### SOFABoot 模块间通信
 
 上下文隔离后，模块与模块间的 Bean 无法直接注入，模块间需要通过 SOFA 服务进行通信，目前SOFABoot 提供了两种形式的服务发布和引用，用于解决不同级别的模块间调用的问题：
 
-- JVM 服务发布和引用：解决一个 SOFABoot 应用内部各个 SOFABoot 模块之间的调用问题， [JVM服务发布与引用](./Modular-service.md)
+- JVM 服务发布和引用：解决一个 SOFABoot 应用内部各个 SOFABoot 模块之间的调用问题， [JVM服务发布与引用](./Modular-service)
 - RPC 服务发布和引用：解决多个 SOFABoot 应用之间的远程调用问题，[RPC服务发布与引用](https://github.com/alipay/sofa-rpc/wiki/Publish-And-Reference)。
 
 ### 模块并行化启动

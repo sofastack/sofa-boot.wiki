@@ -36,4 +36,4 @@ Require-Module 用于定义模块之间的依赖顺序，值是以逗号分隔�
 
 #### Module-Profile
 
-支持 SOFABoot Profile 能力： [SOFABoot Profile](./SOFABoot-Profile.md)
+支持 SOFABoot Profile 能力： [SOFABoot Profile](./SOFABoot-Profile)
