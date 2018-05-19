@@ -4,3 +4,10 @@
 - [健康检查扩展](./HealthCheck)
 - [版本查看](./ViewVersions)
 - [类隔离](./Classloader-Isolation)
+- 模块化开发
+  * [模块化开发介绍](./Modulardevelopment.md)
+  * [快速开始](./Modular-quickstart.md)
+  * [SOFABoot 模块](SOFABoot-Module.md)
+  * [JVM服务发布与引用](./Modular-service.md)
+  * [模块并行化启动](./Modular-parallel.md)
+  * [SOFABoot Profile](./SOFABoot-Profile.md)
