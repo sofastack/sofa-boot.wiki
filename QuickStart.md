@@ -32,9 +32,7 @@ SOFABoot 是直接构建在 Spring Boot 之上，因此可以使用 [Spring Boo
     <version>2.3.2</version>
 </parent>
 ```
-
 然后，添加一个 SOFABoot 健康检查扩展能力的依赖：
-
 ```xml
 <dependency>
     <groupId>com.alipay.sofa</groupId>
