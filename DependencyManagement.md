@@ -26,9 +26,9 @@ SOFABoot 是在 Spring Boot 的基础上提供的功能扩展。基于 Spring Bo
 </dependency>
 ```
 
-**说明: `${sofaboot.version}` 为具体的 SOFABoot 版本，如：`2.3.1`。**
+**说明: `${sofaboot.version}` 为具体的 SOFABoot 版本，如：`2.3.2`。**
 
-**请注意，当前的 `SOFABoot` 的 `2.3.1` 的版本是基于 `Spring Boot 1.4.2.RELEASE` 来构建的。而大家通过 dependencyManagement 方式添加的 SOFABoot 依赖，只管控了 SOFABoot 相关的版本，由于并未修改 parent Spring Boot 的管控依赖方式，所以 Spring Boot 的实际版本和其相关依赖以具体依赖的 Spring Boot 版本为准。如果遇到兼容问题，请第一时间联系我们。**
+**请注意，当前的 `SOFABoot` 的 `2.3.2` 的版本是基于 `Spring Boot 1.4.2.RELEASE` 来构建的。而大家通过 dependencyManagement 方式添加的 SOFABoot 依赖，只管控了 SOFABoot 相关的版本，由于并未修改 parent Spring Boot 的管控依赖方式，所以 Spring Boot 的实际版本和其相关依赖以具体依赖的 Spring Boot 版本为准。如果遇到兼容问题，请第一时间联系我们。**
 
 
 ## 引入 SOFA 中间件
